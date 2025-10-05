@@ -22,7 +22,7 @@ public class GameManager : MonoBehaviour
     public TextMeshProUGUI enterNameText;
 
     [Header("Player List / Reel")]
-    public RectTransform content; // ScrollView Content
+    public RectTransform content; 
     public Button spinButton;
     public float spinSpeed = 1500f;       // initial spin speed
     public float spinDuration = 5f;       // full speed spin time
@@ -44,6 +44,9 @@ public class GameManager : MonoBehaviour
 
     public MinigameManager minigameManager;
 
+    public UIFadeEffectScript enterCountFader;
+
+
     void Start()
     {
         // Cache Layout components
@@ -51,7 +54,8 @@ public class GameManager : MonoBehaviour
         fitter = content.GetComponent<ContentSizeFitter>();
 
         // Initial panel setup
-        panelEnterCount.SetActive(true);
+        panelEnterCount.SetActive(false); // optional, will activate on fade
+        enterCountFader.FadeIn();
         panelEnterNames.SetActive(false);
         panelPlayerList.SetActive(false);
         panelResult.SetActive(false);

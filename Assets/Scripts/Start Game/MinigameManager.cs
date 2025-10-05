@@ -29,6 +29,8 @@ public class MinigameManager : MonoBehaviour
     private int playerCoins = 0;
     private int currentMinigameIndex = -1;
 
+    public UIPopUpEffect resultpop;
+
     void Start()
     {
         // Reflex Duel
@@ -124,7 +126,7 @@ public class MinigameManager : MonoBehaviour
     private void ShowReflexResult(string message)
     {
         reflexResultText.text = message;
-        reflexResultPanel.SetActive(true);
+        resultpop.ShowPopup();
     }
     #endregion
 
