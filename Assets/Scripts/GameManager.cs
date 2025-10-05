@@ -30,6 +30,8 @@ public class GameManager : MonoBehaviour
 
     [Header("Result")]
     public TextMeshProUGUI selectedPlayerText;
+    public Button tapButton;
+
 
     private List<string> playerNames = new List<string>();
     private int totalPlayers;
@@ -39,6 +41,8 @@ public class GameManager : MonoBehaviour
 
     private VerticalLayoutGroup layoutGroup;
     private ContentSizeFitter fitter;
+
+    public MinigameManager minigameManager;
 
     void Start()
     {
@@ -55,6 +59,7 @@ public class GameManager : MonoBehaviour
         confirmCountButton.onClick.AddListener(OnConfirmCount);
         nextPlayerButton.onClick.AddListener(OnNextPlayer);
         spinButton.onClick.AddListener(StartSpin);
+        tapButton.onClick.AddListener(OnTapToContinue);
     }
 
     #region Enter Player Count
@@ -227,4 +232,13 @@ public class GameManager : MonoBehaviour
         }
     }
     #endregion
+
+    public void OnTapToContinue()
+    {
+        panelPlayerList.SetActive(false);
+        panelResult.SetActive(false);
+        
+        // Tell MinigameManager to start a random minigame
+        minigameManager.StartRandomMinigame();
+    }
 }

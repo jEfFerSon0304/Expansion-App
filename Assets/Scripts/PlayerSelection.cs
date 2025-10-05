@@ -25,8 +25,6 @@ public class SlotMachineReel : MonoBehaviour
 
     private bool spinning = false;
     private float playerHeight = 150f; // height of each name item
-    public MinigameManager minigameManager;
-
 
     void Start()
     {
@@ -138,12 +136,5 @@ public class SlotMachineReel : MonoBehaviour
             panelPlayerList.SetActive(true);
             panelResult.SetActive(true);
         }
-    }
-
-    public void OnTapToContinue()
-    {
-
-        // Tell MinigameManager to start a random minigame
-        minigameManager.StartRandomMinigame();
     }
 }
