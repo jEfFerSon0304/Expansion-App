@@ -133,7 +133,7 @@ public class SlotMachineReel : MonoBehaviour
             float delta = closest.anchoredPosition.y;
             content.anchoredPosition -= new Vector2(0, delta);
             selectedPlayerText.text = closest.GetComponent<TextMeshProUGUI>().text;
-            panelPlayerList.SetActive(false);
+            panelPlayerList.SetActive(true);
             panelResult.SetActive(true);
         }
     }

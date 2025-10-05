@@ -222,7 +222,7 @@ public class GameManager : MonoBehaviour
             content.anchoredPosition -= new Vector2(0, delta);
             selectedPlayerText.text = closest.GetComponent<TextMeshProUGUI>().text;
 
-            panelPlayerList.SetActive(false);
+            panelPlayerList.SetActive(true);
             panelResult.SetActive(true);
         }
     }
