@@ -46,9 +46,22 @@ public class GameManager : MonoBehaviour
 
     public UIFadeEffectScript enterCountFader;
 
+    public GameObject eventCartWheelPanel;
+
 
     void Start()
     {
+
+        // Optional: Hide all other panels
+        foreach (Transform child in transform)
+        {
+            child.gameObject.SetActive(false);
+        }
+
+        // Show cart wheel panel
+        if (eventCartWheelPanel != null)
+            eventCartWheelPanel.SetActive(true);
+
         // Cache Layout components
         layoutGroup = content.GetComponent<VerticalLayoutGroup>();
         fitter = content.GetComponent<ContentSizeFitter>();
