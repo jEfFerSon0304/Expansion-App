@@ -82,6 +82,7 @@ public class CartWheel : MonoBehaviour
             case "Lucky Chest":
                 Debug.Log("Open Lucky Chest!");
                 break;
+            
             // Add all 12 events here
             default:
                 Debug.Log($"Event '{eventName}' triggered!");
