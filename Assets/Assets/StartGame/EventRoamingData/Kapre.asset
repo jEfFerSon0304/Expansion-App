@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c8cbe5798c126dc448dfec7e4b0d98dd, type: 3}
+  m_Name: Kapre
+  m_EditorClassIdentifier: Assembly-CSharp::EventRoamingData
+  Name: Kapre
+  Description: 'High among the treetops, the Kapre watches with glowing eyes, his
+    cigar smoke drifting like fog in the night. Travelers who wander too far feel
+    his heavy gaze, unsure if it
+
+    means danger or protection.'
+  Image: {fileID: 0}

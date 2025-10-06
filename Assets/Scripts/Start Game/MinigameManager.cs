@@ -6,9 +6,9 @@ using System.Collections;
 public class MinigameManager : MonoBehaviour
 {
     [Header("Mini-Game Panels")]
-    public GameObject[] minigamePanels;          // Reflex Duel, Lucky Chest
-    public GameObject blankPanel;                // full-screen tappable placeholder
-    public GameObject roundControllerPanel;      // next panel after blank
+    public GameObject[] minigamePanels;          
+    public GameObject blankPanel;               
+    public GameObject roundControllerPanel;
 
     [Header("Reflex Duel UI")]
     public GameObject reflexDuelPanel;

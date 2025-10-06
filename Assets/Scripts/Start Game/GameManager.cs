@@ -26,7 +26,7 @@ public class GameManager : MonoBehaviour
     public Button spinButton;
     public float spinSpeed = 1500f;       // initial spin speed
     public float spinDuration = 5f;       // full speed spin time
-    public float slowDownDuration = 10f; // smooth slowdown
+    public float slowDownDuration = 10f;  // smooth slowdown
 
     [Header("Result")]
     public TextMeshProUGUI selectedPlayerText;
@@ -46,22 +46,8 @@ public class GameManager : MonoBehaviour
 
     public UIFadeEffectScript enterCountFader;
 
-    public GameObject eventCartWheelPanel;
-
-
     void Start()
     {
-
-        // Optional: Hide all other panels
-        foreach (Transform child in transform)
-        {
-            child.gameObject.SetActive(false);
-        }
-
-        // Show cart wheel panel
-        if (eventCartWheelPanel != null)
-            eventCartWheelPanel.SetActive(true);
-
         // Cache Layout components
         layoutGroup = content.GetComponent<VerticalLayoutGroup>();
         fitter = content.GetComponent<ContentSizeFitter>();
@@ -255,7 +241,7 @@ public class GameManager : MonoBehaviour
         panelPlayerList.SetActive(false);
         panelResult.SetActive(false);
         
-        // Tell MinigameManager to start a random minigame
+        // Start a random minigame
         minigameManager.StartRandomMinigame();
     }
 }

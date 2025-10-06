@@ -4,7 +4,7 @@ using static UnityEngine.Rendering.DebugUI;
 
 public class MainMenu : MonoBehaviour
 {
-    public GameObject roundController;
+    public GameObject StartGame;
     public GameObject howToPlayPanel;
     public GameObject guidePanel;
     public GameObject settingsPanel;
@@ -21,21 +21,19 @@ public class MainMenu : MonoBehaviour
         AudioManager.Instance.PlayMusic(defaultMusicClip);
     }
 
-    public void ShowRoundController() { 
-        roundController.SetActive(true);
+    public void ShowRoundController() {
+        StartGame.SetActive(true);
         howToPlayPanel.SetActive(false);
         guidePanel.SetActive(false);
         settingsPanel.SetActive(false);
         gameObject.SetActive(false);
-
-        roundController.GetComponent<RoundController>().ResetRoundController();
     }
 
     // Show How to Play
     public void ShowHowToPlay()
     {
         howToPlayPanel.SetActive(true);
-        roundController.SetActive(false);
+        StartGame.SetActive(false);
         guidePanel.SetActive(false);
         settingsPanel.SetActive(false);
         gameObject.SetActive(false); // hide menu
@@ -45,7 +43,7 @@ public class MainMenu : MonoBehaviour
     public void ShowGuide()
     {
         guidePanel.SetActive(true);
-        roundController.SetActive(false);
+        StartGame.SetActive(false);
         howToPlayPanel.SetActive(false);
         settingsPanel.SetActive(false);
         gameObject.SetActive(false);
@@ -55,7 +53,7 @@ public class MainMenu : MonoBehaviour
     public void ShowSettings()
     {
         settingsPanel.SetActive(true);
-        roundController.SetActive(false);
+        StartGame.SetActive(false);
         howToPlayPanel.SetActive(false);
         guidePanel.SetActive(false);
         gameObject.SetActive(false);
@@ -64,7 +62,7 @@ public class MainMenu : MonoBehaviour
     // Go back to Main Menu
     public void BackToMenu()
     {
-        roundController.SetActive(false);
+        StartGame.SetActive(false);
         howToPlayPanel.SetActive(false);
         guidePanel.SetActive(false);
         settingsPanel.SetActive(false);

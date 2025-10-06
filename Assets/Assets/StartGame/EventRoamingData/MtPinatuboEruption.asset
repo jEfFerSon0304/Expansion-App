@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c8cbe5798c126dc448dfec7e4b0d98dd, type: 3}
+  m_Name: MtPinatuboEruption
+  m_EditorClassIdentifier: Assembly-CSharp::EventRoamingData
+  Name: Mt. Pinatubo Eruption
+  Description: In 1991, Mt. Pinatubo erupted in one of the largest volcanic events
+    of the 20th century, covering towns in ash and altering the global climate. Volcanic
+    eruptions in the country can destroy villages, block routes, and reshape landscapes.
+  Image: {fileID: 0}
